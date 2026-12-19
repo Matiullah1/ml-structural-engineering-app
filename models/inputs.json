@@ -1,0 +1,202 @@
+{
+ "concrete": {
+  "X": [
+   "Cement",
+   "Slag",
+   "Fly ash",
+   "Water",
+   "Superplasticizer",
+   "Coarse aggregate",
+   "Fine aggregate",
+   "Water/binder",
+   "Binder",
+   "Log age"
+  ],
+  "range": {
+   "Cement": [
+    102.0,
+    257.7,
+    540.0
+   ],
+   "Slag": [
+    0.0,
+    22.0,
+    359.4
+   ],
+   "Fly ash": [
+    0.0,
+    0.0,
+    200.1
+   ],
+   "Water": [
+    121.75,
+    185.7,
+    247.0
+   ],
+   "Superplasticizer": [
+    0.0,
+    6.0,
+    32.2
+   ],
+   "Coarse aggregate": [
+    801.0,
+    968.0,
+    1145.0
+   ],
+   "Fine aggregate": [
+    594.0,
+    779.32,
+    992.6
+   ],
+   "Age": [
+    1.0,
+    28.0,
+    365.0
+   ],
+   "Water/binder": [
+    0.23507335380416242,
+    0.48,
+    0.9
+   ],
+   "Binder": [
+    200.0,
+    388.48,
+    640.0
+   ]
+  }
+ },
+ "beam": {
+  "X": [
+   "Width b",
+   "Effective depth d",
+   "Concrete strength fc",
+   "Steel yield strength fy",
+   "Steel ratio",
+   "Aggregate size",
+   "Shear span ratio a/d"
+  ],
+  "range": {
+   "Width b": [
+    50.0,
+    153.9,
+    3005.0
+   ],
+   "Effective depth d": [
+    65.0,
+    270.0,
+    2000.0
+   ],
+   "Concrete strength fc": [
+    12.25,
+    32.09,
+    130.15
+   ],
+   "Steel yield strength fy": [
+    283.0,
+    433.0,
+    1779.0
+   ],
+   "Steel ratio": [
+    0.139,
+    1.873,
+    6.635
+   ],
+   "Aggregate size": [
+    5.0,
+    19.0,
+    51.0
+   ],
+   "Shear span ratio a/d": [
+    2.4,
+    3.06,
+    8.1
+   ]
+  }
+ },
+ "column": {
+  "X": [
+   "Circular section",
+   "Depth D",
+   "Aspect ratio L/D",
+   "Concrete strength fc",
+   "Axial load ratio",
+   "Longitudinal steel ratio",
+   "Bar yield strength",
+   "Hoop ratio",
+   "Hoop yield strength",
+   "Hoop spacing s/D"
+  ],
+  "range": {
+   "Circular section": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "Depth D": [
+    80.0,
+    305.0,
+    1520.0
+   ],
+   "Aspect ratio L/D": [
+    1.0,
+    3.00109409190372,
+    10.0
+   ],
+   "Concrete strength fc": [
+    16.0,
+    34.1,
+    118.0
+   ],
+   "Axial load ratio": [
+    -0.09860090687555792,
+    0.16680109943356175,
+    0.9003429878048782
+   ],
+   "Longitudinal steel ratio": [
+    0.52,
+    2.42,
+    6.03
+   ],
+   "Bar yield strength": [
+    240.0,
+    438.5,
+    587.1
+   ],
+   "Hoop ratio": [
+    0.0,
+    0.5361651462126581,
+    2.9491396092370104
+   ],
+   "Hoop yield strength": [
+    200.0,
+    420.0,
+    1424.0
+   ],
+   "Hoop spacing s/D": [
+    0.035526315789473684,
+    0.2,
+    1.0
+   ],
+   "P": [
+    -634.0,
+    517.0,
+    8000.0
+   ],
+   "B": [
+    80.0,
+    305.0,
+    1520.0
+   ],
+   "L": [
+    80.0,
+    1140.0,
+    9140.0
+   ],
+   "Shear demand/capacity": [
+    0.10546966769993898,
+    0.5560158005777762,
+    5.7706433889200275
+   ]
+  }
+ }
+}
