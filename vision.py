@@ -51,12 +51,15 @@ def overlay(photo, mask, a=.55):
 def draw_boxes(photo, found):
     o = photo.copy()
     h, w = o.shape[:2]
-    line, size = max(2, round(max(h, w) / 250)), max(h, w) / 900
-    thin = max(1, line // 2)
+    line, size = max(2, round(max(h, w) / 250)), max(h, w) / 750
+    thin, labels = max(1, line // 2), []
     for c, score, x0, y0, x1, y1 in found:
         text = f"{NAMES[c]} {score:.2f}"
         (tw, th), _ = cv2.getTextSize(text, cv2.FONT_HERSHEY_SIMPLEX, size, thin)
         x, y = max(min(int(x0 * w), w - tw - 6), 0), max(int(y0 * h), th + 8)
+        while any(abs(y - b) < th + 8 and x < a + n and a < x + tw + 6 for a, b, n in labels):      # labels must not hide each other
+            y += th + 8
+        labels.append((x, y, tw + 6))
         cv2.rectangle(o, (int(x0 * w), int(y0 * h)), (int(x1 * w), int(y1 * h)), COLORS[c], line)
         cv2.rectangle(o, (x, y - th - 8), (x + tw + 6, y), COLORS[c], -1)
         cv2.putText(o, text, (x + 3, y - 5), cv2.FONT_HERSHEY_SIMPLEX, size, (255, 255, 255), thin, cv2.LINE_AA)
