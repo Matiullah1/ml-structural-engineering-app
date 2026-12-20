@@ -1,6 +1,18 @@
 [theme]
 base = "light"
-primaryColor = "#2a78d6"
+primaryColor = "#8a1538"
+backgroundColor = "#f4f5f6"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1d2733"
+borderColor = "#d5d9de"
+showWidgetBorder = true
+baseRadius = "6px"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFontSizes = ["2.1rem", "1.3rem", "1.1rem"]
+headingFontWeights = [700, 600, 600]
+
+[client]
+toolbarMode = "minimal"
 
 [server]
 maxUploadSize = 20

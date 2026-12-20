@@ -28,6 +28,8 @@ streamlit run app.py
 
 - `app.py`: start page and menu
 - `views/`: the pages of the applications
+- `ui.py`: style, result cards and drawings of the beam and the column
+- `predict.py`: runs the models for concrete, beams and columns
 - `mechanics.py`: ACI 318-19 equation and the shear check of columns
 - `vision.py`: runs the three vision models
 - `models/`: the trained models
