@@ -18,13 +18,13 @@ def load():
             for k, f in (("classify", "classify_resnet50"), ("detect", "detect_yolo11s"), ("segment", "segment_deeplabv3plus"))}
 
 
-@st.cache_data(show_spinner="Looking for damage ...", max_entries=20)
+@st.cache_data(show_spinner="Inspecting the photo ...", max_entries=20)
 def look(small, limit):
     m = load()
     return classify(m["classify"], small), boxes(m["detect"], small, limit), damaged_area(m["segment"], small)
 
 
-ui.title("Damage in a photo", "Three models look at the same photo: one names the main damage, one draws boxes, and one marks the damaged area.")
+ui.title("Concrete inspection", "Upload a photo of a concrete structure. Three models inspect it: one names the main damage, one draws boxes, and one marks the damaged area.")
 examples = {p.stem.replace("_", " "): p for p in sorted((ROOT / "examples").glob("*.jpg"))}
 with ui.card("in"):
     a, b = st.columns([1.2, 1], gap="large")

@@ -5,14 +5,14 @@ import streamlit as st
 import ui
 
 ui.title("Machine Learning for Structural Engineering",
-         "Change a concrete mix, a beam or a column and see what a trained model predicts. Or let three models look for damage in a photo.")
+         "Change a concrete mix, a beam or a column and see what a trained model predicts. Or inspect a photo of damaged concrete.")
 draw = {"strength": ui.draw_cube, "beam": lambda: ui.draw_beam(300, 450, 1.2, 2.4, (5, 20, 440, 180)),
         "column": lambda: ui.draw_column(False, 400, 400, 1500, 150, 2, (40, 10, 260, 280)),
-        "damage": lambda: ui.thumb(Path(__file__).resolve().parents[1] / "examples/Rebar_damage.jpg")}
+        "inspection": lambda: ui.thumb(Path(__file__).resolve().parents[1] / "assets/inspection.jpg")}
 items = [("strength", "Concrete strength", "How strong is this mix after 3, 28 or 90 days?", "Open concrete"),
          ("beam", "Beam shear strength", "How much shear can a beam without stirrups carry?", "Open beam"),
          ("column", "Column failure mode", "Will the column fail in flexure or in shear?", "Open column"),
-         ("damage", "Damage in a photo", "Where are the cracks, concrete loss and rebar damage?", "Open damage photo")]
+         ("inspection", "Concrete inspection", "Where are the cracks, concrete loss and rebar damage?", "Open inspection")]
 for k in (0, 2):
     for place, (page, name, text, link) in zip(st.columns(2), items[k:k + 2]):
         with place, ui.card(page):
@@ -30,7 +30,7 @@ with ui.card("quality"):
         ["Compressive strength of concrete", "Gradient boosting", "R² = 0.93"],
         ["Shear strength of beams without stirrups", "Gaussian process", "R² = 0.93"],
         ["Failure mode of columns", "Gradient boosting", "Accuracy = 0.87"],
-        ["Main damage in a photo", "ResNet50", "Accuracy = 0.87"],
+        ["Main damage type", "ResNet50", "Accuracy = 0.87"],
         ["Damage boxes", "YOLO11s", "mAP50 = 0.67"],
         ["Damaged area", "DeepLabV3+", "Mean IoU = 0.61"]])
     ui.html("<div class='note'>Made in the UREP project <i>Machine Learning for Structural Engineering: A Hands-on Approach for "

@@ -8,7 +8,7 @@ pages = [
     st.Page("views/strength.py", title="Concrete", icon=":material/science:"),
     st.Page("views/beam.py", title="Beam", icon=":material/straighten:"),
     st.Page("views/column.py", title="Column", icon=":material/view_column:"),
-    st.Page("views/damage.py", title="Damage photo", icon=":material/photo_camera:"),
+    st.Page("views/inspection.py", title="Inspection", icon=":material/search:"),
 ]
 page = st.navigation(pages, position="top")
 ui.style()

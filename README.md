@@ -5,7 +5,7 @@ Two small Streamlit applications from the project *Machine Learning for Structur
 | Application | What it does | Models |
 |---|---|---|
 | Strength and failure mode | Predicts the compressive strength of concrete, the shear strength of beams without stirrups and the failure mode of columns | Gradient boosting, Gaussian process |
-| Damage in a photo | Names the main damage, draws boxes around it and marks the damaged area | ResNet50, YOLO11s, DeepLabV3+ |
+| Concrete inspection | Names the main damage, draws boxes around it and marks the damaged area | ResNet50, YOLO11s, DeepLabV3+ |
 
 **For teaching only.** Do not use the results for design or for a safety decision.
 
